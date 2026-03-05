@@ -1,0 +1,8 @@
+requests==2.32.3
+pandas==2.2.0
+torch==2.2.2
+transformers==4.38.2
+matplotlib==3.8.3
+py-vncorenlp==0.0.1.6
+numpy==1.26.4
+scikit-learn==1.4.1
